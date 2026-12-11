@@ -16,7 +16,7 @@
 <div id="details" role="dialog" aria-modal="true" aria-label="Movie details"><div class="detail-box"><div><img id="detailPoster" alt="Movie poster"></div><div><button class="close-button" id="closeDetails">Close ✕</button><h2 id="detailTitle"></h2><p id="detailMeta"></p><p id="detailOverview"></p><div class="providers"><h3>Where to Watch in the Philippines</h3><div id="providerList" class="provider-list">Checking availability...</div></div><p class="attribution">Streaming availability powered by JustWatch. Availability can change. Follow the link for current options.</p></div></div></div>
 <footer>© 2026 CineScope. Student movie discovery project. This product uses the TMDB API but is not endorsed or certified by TMDB.</footer>
 <script>
-// Paste your TMDB API Key (v3 auth) between the quotation marks below.
+
 var apiKey = "c073d98fa8f3047c51430ad5dc33a035";
 var apiBase = "https://api.themoviedb.org/3";
 var imageBase = "https://image.tmdb.org/t/p/w500";
@@ -26,7 +26,7 @@ var movieCount = document.getElementById("movieCount");
 var message = document.getElementById("message");
 
 function loadPopularMovies() {
-    if (apiKey == "PASTE_YOUR_TMDB_V3_API_KEY_HERE") {
+    if (apiKey == "c073d98fa8f3047c51430ad5dc33a035") {
         message.innerHTML = "Add your TMDB API key in the JavaScript section to load movies.";
         movieCount.innerHTML = "0 Movies";
         return;
